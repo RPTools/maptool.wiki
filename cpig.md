@@ -6,6 +6,6 @@
 
 1. Execution of the installer cannot require a JRE to be preinstalled at the time the installer runs (i.e. no JAR file installers).  This means the installer must be a binary or a script that can be executed natively and can use a bundled JRE.
 
-Examples of some [open source installer generators for Java applications](http://java-source.net/open-source/installer-generators) are on that page, but many of them require a pre-installed JRE to run the installer; that's unacceptable using rule 3, above.
+Examples of some [open source installer generators for Java applications](http://java-source.net/open-source/installer-generators) are on that page, but many of them require a pre-installed JRE to run the installer; that's unacceptable per rule 3, above.
 
 Currently, it looks like Travis-CI can build on Linux and OSX.  A separate build environment will be needed for Windows.  Further, once the build is complete, the release images can be uploaded to GitHub Releases.  Storage space available for GHR is unknown; will verify available space later.
