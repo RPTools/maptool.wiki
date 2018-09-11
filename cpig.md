@@ -1,3 +1,5 @@
+(This is likely all moot, given that Java 9+ includes the `javapackager` utility.)
+
 ## Criteria for an installer would be:
 
 1. Must be able to build an installer for all of our supported platforms from any of our supported platforms (i.o.w. I want to be able to build Windows, Linux, and Mac installers on any of those platforms).
