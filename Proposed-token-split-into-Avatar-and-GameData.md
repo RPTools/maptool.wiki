@@ -26,9 +26,13 @@ But are there situations where that's not appropriate?  Could the GM want two av
 
 ### User Interface
 
-If a player uses **Meta-C** and **Meta-V** to copy/paste, they should probably default to shared game data _in most cases_.  Exceptions would include copying tokens that represent mounts that have just been purchased, or multiple creatures summoned via a spell.  How do they distinguish between those use cases?  Using **Meta-C** is commonly interpreted by most programs as copying data, so copying the game data makes sense.  But how should they do copy/paste which results in shared game data?  Maybe the **Meta-C** stays the same, but using **Shift-Meta-V** does a "shared paste"?  It would be quite intrusive to provide a popup on _every_ paste attempt to confirm the user's intentions, but perhaps there should be a option to do just that and it should default to on?  Perhaps a transparent overlay on top of the newly pasted token with some kind of "copy" symbol vs. a "shared" symbol?  It could remain for 2 seconds and then fade away.  The user would have immediate feedback without requiring any additional action to clear.  Perhaps an option leaves the symbol in place until the user mouses over the token, or until they click on the token the first time?
+If a player uses **Meta-C** and **Meta-V** to copy/paste, they should probably default to shared game data _in most cases_.  Exceptions would include copying tokens that represent mounts that have just been purchased, or multiple creatures summoned via a spell.  How do they distinguish between those use cases?  Using **Meta-C** is commonly interpreted by most programs as copying data, so copying the game data makes sense.  But how should they do copy/paste which results in shared game data?
 
-Adding the **Shift** key to the paste operation means the copy operation doesn't have to be performed again, saving the user a keystroke.
+Maybe the **Meta-C** stays the same, but using **Shift-Meta-V** does a "shared paste"?  Or, the letter next to **V** on a U.S. keyboard is **B** and the **Meta-B** keystroke isn't currently used in MapTool, so maybe use that for shared paste?
+
+Maybe there should be an option for a popup confirmation (like there is for new tokens dropped on the map) and it should default to on?
+
+Maybe a transparent overlay on top of the newly pasted token with some kind of "copy" symbol vs. a "shared" symbol?  It could remain for 2 seconds and then fade away.  The user would have immediate feedback without requiring any additional action to clear.  Perhaps an option leaves the symbol in place until the user mouses over the token, or until they click on the token the first time?
 
 ## Summary
 
@@ -36,4 +40,4 @@ Clearly, these types of things will require some testing.
 
 As you can clearly see, we haven't worked out all of the details.  Our goal at this point is to lay out our concepts and try to identify the major issues.  Over time, I'll try to distill our discussions into a form that can be presented here (we have dozens of pages of dialogues and examples), but that's likely to come in a trickle most times and then sudden deluges, as time becomes available.
 
-(I'm working on making some design diagrams available, but I have to link to a URL, which means they need to be checked into the repository.  Which means I need to decide whether I'm going to link to a particular commit or to HEAD on the **master** branch or development branch, so that updates don't require me to come back here and edit the link.)
+(I'm working on making some design diagrams available, but I have to link to a URL from the wiki, which means they need to be checked into the repository.  Which means I need to decide whether I'm going to link to a particular commit or to HEAD on the **master** branch or development branch, so that updates don't require me to come back here and edit the link.)
