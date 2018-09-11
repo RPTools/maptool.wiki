@@ -34,4 +34,6 @@ Adding the **Shift** key to the paste operation means the copy operation doesn't
 
 Clearly, these types of things will require some testing.
 
-As you can clearly see, we haven't worked out all of the details.  Our goal at this point is to lay out our concepts and try to identify the major issues.  Over time, I'll try to distill our discussions into a form that can be presented here (we have dozens of pages of dialogues and examples), but that's likely to come in a trickle most times and then sudden deluges, as time becomes available.  An interested reader may want to peruse the associated diagrams as well, to get an overview of the expected design.
+As you can clearly see, we haven't worked out all of the details.  Our goal at this point is to lay out our concepts and try to identify the major issues.  Over time, I'll try to distill our discussions into a form that can be presented here (we have dozens of pages of dialogues and examples), but that's likely to come in a trickle most times and then sudden deluges, as time becomes available.
+
+(I'm working on making some design diagrams available, but I have to link to a URL, which means they need to be checked into the repository.  Which means I need to decide whether I'm going to link to a particular commit or to HEAD on the **master** branch or development branch, so that updates don't require me to come back here and edit the link.)
