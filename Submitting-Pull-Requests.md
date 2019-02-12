@@ -4,4 +4,4 @@ Thanks for the code submission! Being an Open Source project means anyone can su
 
 2. All changes should have an open GitHub Issue and the commits should mention the issue by number, like "Added i18n strings to fix issue #206".  Feel free to comment on an Issue before working on it to have it assigned so multiple people don't work on the same issue (unless needed!).
 
-3. CHANGELOG.MD should be updated, adding the Issue(s) you are completing to the top of the list. It should include a link to the Issue # and it's description, followed by a brief summary of what was fixed or added.
+3. CHANGE_LOG.MD should be updated, adding the Issue(s) you are completing to the top of the list. It should include a link to the Issue # and it's description, followed by a brief summary of what was fixed or added.
