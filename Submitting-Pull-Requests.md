@@ -8,6 +8,6 @@ Thanks for the code submission! Being an Open Source project means anyone can su
 
 4.  Branch management for pull requests:
 
-    1.  PRs for new features should always be against the latest development branch.
+    1.  PRs for new features should always be against the latest development branch, which we name `develop`.
     2.  PRs for bug fixes should always be made against the latest stable branch (unless you bug fix is for a not-yet-stable feature, of course).
     3.  You may be asked to resubmit a PR that isn't made against the correct branch.  If your PR is simply out of date with respect to our repo, you can simply run a fast-forward merge on your personal repo to bring your PR up to speed (potentially correcting any conflicts that may occur).
