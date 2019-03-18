@@ -17,4 +17,4 @@ _*Note: Once you have marked this as a "Latest release", the GitHub API will ret
 #### Oh oh, I made a mistake, now what?
 No worries mate. Just edit the Release. You can delete the artifacts if needed. If you change the Tag Name, it will trigger another build/deploy. You will probably want to change the Target to the branch (vs the current commit) if you had to make a code change and want to create a new build based on latest code from that branch.
 
-_*Note: If you need to re-release using the same version, you need to delete the tag first before you can reuse it. The CI process is triggered on the Tag being created.
+_*Note: If you need to re-release using the same version, you need to delete the tag first before you can reuse it. The CI process is triggered on the Tag being created.  If you are pushing to the repo from a command line client, be aware that `git` does not push tags unless they are annotated, by default._
