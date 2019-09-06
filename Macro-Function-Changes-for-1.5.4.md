@@ -1,6 +1,6 @@
 Summary of the changes/additions to macros for MapTool 1.5.4
 
-One of the most significant changes which isn't visible is that macro functions that modify tokens no longer cause the entire token to be sent out to all clients (and in some cases twice!) but instead just send the relevant changes.
+One of the most significant changes, which isn't visible, is that macro functions which modify tokens no longer cause the entire token to be sent out to all clients (and in some cases twice!) but instead just send the relevant changes.  This can give a significant performance improvement to frameworks that frequently change states or other token properties during combat or other high activity periods.
 
 ### New Macro Functions
 * getFrameProperties(frameName) - Returns the current properties of the named frame.
