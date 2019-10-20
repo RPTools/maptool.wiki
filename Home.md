@@ -1,5 +1,12 @@
-Welcome to the maptool wiki!
+Welcome to the MapTool wiki!
 
-Here is a page regarding [cross-platform installer generators](cpig) (mostly moot as of Java 9).
+## User Documentation
+Most user focused documentation will be found on the main [RPTools Documentation Wiki](http://www.lmwcs.com/rptools/wiki/Main_Page).  Some Frequently Asked Questions are answered on the FAQ page here in the GitHub wiki.
 
+[FAQ](FAQ)
+
+## Build Management
+[Cross-platform Installer Generators](cpig) (mostly moot as of Java 9).
+
+## Future Development Concepts
 Overview of some concepts for [splitting a token](Proposed-token-split-into-Avatar-and-GameData) into two pieces, visual attributes and game data properties.
