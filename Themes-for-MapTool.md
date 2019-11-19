@@ -37,5 +37,5 @@ This archive has several themes that you can experiment with. Most are base them
 [TakeharaThemes.zip](https://github.com/RPTools/maptool/files/3866418/TakeharaThemes.zip)
 
 **Includes:**
-* Dark_Mode.theme
-* Flat.theme
+* Dark_Mode.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69194008-5484cf80-0ae5-11ea-9715-2ad8120bb633.png)
+* Flat.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69194014-59498380-0ae5-11ea-83f0-164f086a78db.png)
