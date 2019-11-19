@@ -5,6 +5,10 @@ MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.
 
 `c:\users\username\`
 
+**MapTool config directory under Windows:**
+
+`c:\users\username\.maptool-rptools\config`
+
 **Working directory for default installation under Windows**
 
 `c:\users\username\appdata\local\MapTool\app`
