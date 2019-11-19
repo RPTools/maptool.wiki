@@ -1,4 +1,4 @@
-MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.  MapTool uses the default theme of TinyLaF by, well, default but this can be changed by placing a different default.theme file where it can be found when MapTool starts.  The preferred location is in the home directory of your user account.  A theme placed there will be loaded by any version of MapTool no matter where it is installed.  Alternatively you can put it in the MapTool install directory with the `.jar` file where it will only be seen by that particular install of MapTool.
+MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.  MapTool uses the default theme of TinyLaF by, well, default but this can be changed by placing a different default.theme file where it can be found when MapTool starts.  The preferred location is in the home directory of your user account.  A theme placed there will be loaded by any version of MapTool no matter where it is installed.  Alternatively you can put it in the MapTool working directory alongside the `.jar` file where it will only be seen by that particular install of MapTool.
 
 ### Theme Locations
 **User Home under Windows:**
@@ -16,13 +16,13 @@ This archive has several themes that you can experiment with. Most are base them
 
 ### Default TinyLaF Themes
 * Default.theme
-* Forest.theme
-* Golden.theme
+* Forest.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69111994-66f6fe80-0a3c-11ea-9285-576c308d3715.png)
+* Golden.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69113140-5bf19d80-0a3f-11ea-8f6f-e8992632e546.png)
 * Nightly.theme
-* Silver.theme
+* Silver.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69113183-83e10100-0a3f-11ea-8361-4c47f505989c.png)
 * Unicode.theme
 
 ### Large Font Themes
-* MyDefault16.theme
+* MyDefault16.theme - [Screenshot](https://user-images.githubusercontent.com/34379254/69113213-9eb37580-0a3f-11ea-93fc-3942ca661aa5.png)
 * Nightly14.theme
 * Nightly16.theme
