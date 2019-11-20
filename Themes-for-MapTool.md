@@ -1,4 +1,6 @@
-MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.  MapTool uses the default theme of TinyLaF by, well, default but this can be changed by placing a different default.theme file where it can be found when MapTool starts.  The preferred location is in the home directory of your user account.  A theme placed there will be loaded by any version of MapTool no matter where it is installed.  Alternatively you can put it in the MapTool working directory alongside the `.jar` file where it will only be seen by that particular install of MapTool.
+MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.  MapTool uses the default theme of TinyLaF by, well, default but this can be changed by placing a different **default.theme** file where it can be found when MapTool starts.  The preferred location is in the home directory of your user account.  A theme placed there will be loaded by any version of MapTool no matter where it is installed.  Alternatively you can put it in the MapTool working directory alongside the `.jar` file where it will only be seen by that particular install of MapTool.
+
+Note that the theme file must be called _**Default.theme**_ to be automatically loaded. Case doesn't matter on Windows but may on Linux and MacOS.
 
 ## Theme Locations
 **User Home under Windows:**
