@@ -10,3 +10,6 @@ Most user focused documentation will be found on the main [RPTools Documentation
 
 ## Future Development Concepts
 Overview of some concepts for [splitting a token](Proposed-token-split-into-Avatar-and-GameData) into two pieces, visual attributes and game data properties.
+
+## Guide to hosting MapTool on AWS
+[Running MapTool Headless](Running-MapTool-Headless)
