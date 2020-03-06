@@ -69,12 +69,14 @@ First off!
 
 gives you something like: `maptool:x:1003:1003::/home/maptool:/bin/bash`
 
+Note the user number (`1003` in this example).  You'll need to use it in the steps below.
+
 Now, do these:
 ```
 sudo mkdir /run/user/1003/xpra/
 sudo chown maptool:maptool /run/user/1003/xpra/
 ```
-Using whatever number your install gave maptool (this one is 1003)
+Using whatever user number your install gave the _maptool_ user. In this example the user number is 1003.
 
 
 ### Now to test!
