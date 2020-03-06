@@ -1,6 +1,6 @@
 ## How to get Maptool working "Headless", a Guide by Akaiku
 
-_Prereq: Having an aws instance up and reachable using linux and also have opened the ports needed for this_
+_Prereq: Having an AWS instance up and reachable using Ubuntu linux and also have opened the ports needed for this._
 
 ### install xpra
 
@@ -33,13 +33,13 @@ make maptool user so not exceptionally insecure:
 sudo useradd maptool
 sudo passwd maptool
 ```
-use whatever password, it will be unlikely to be used after the inital setup.
+use whatever password, but pick a different one from your xpra password.  It l be unlikely to be used after the inital setup.
 
 now, make sure the /home/maptool directory exists, if not, make it.
 ```
 sudo mkdir /home/maptool
-chown maptool:maptool /home/maptool
-chmod 777 /home/maptool
+sudo chown maptool:maptool /home/maptool
+sudo chmod 777 /home/maptool
 ```
 
 That makes it all reachable by the account you are logged in as well.
@@ -57,16 +57,17 @@ Make a script to launch xpra with the correct settings, as they looove messing w
 paste this in
 ```
 #!/bin/bash
-xpra start  --bind-tcp=0.0.0.0:14500 --tcp-auth=password:value=xxxx --start-new-commands=yes  --start=/opt/MapTool/MapTool
+xpra start  --bind-tcp=0.0.0.0:14600 --tcp-auth=password:value=xxxx --start-new-commands=yes  --start=/opt/MapTool/MapTool
 ```
-The bind-tcp command, you change the number after the : to some random not-used socket number. Change the value after value to whatever secert password you wanna log into this with.
+The bind-tcp command, you change the number after the `:` to some random, not-used socket number. Change the value after _password_ to whatever secret password you wanna log into _xpra_ with.
 
 Lets assume your user is also missing a log folder!
+
 First off!
 
 `cat etc/passwd | grep maptool`
 
-gives you something like: maptool:x:1003:1003::/home/maptool:/bin/bash
+gives you something like: `maptool:x:1003:1003::/home/maptool:/bin/bash`
 
 Now, do these:
 ```
@@ -76,7 +77,7 @@ sudo chown maptool:maptool /run/user/1003/xpra/
 Using whatever number your install gave maptool (this one is 1003)
 
 
-Now to test!
+### Now to test!
 
 ```
 su maptool
@@ -92,7 +93,11 @@ Actual log file name is now: /run/user/1003/xpra/:0.log
 ```
 The first line comes up immediately, the second after a slight delay.
 
-Now to actually connect to it!
+You should check the s3404.log file, and if you read something like this:
+`0.0.0.0:14500 address already in user/1003/xpra/S3404`
+That means you need to change the port number used above.
+
+### Now to actually connect to it!
 
 https://www.xpra.org/trac/wiki/Download
 
@@ -114,6 +119,7 @@ To upload your campaign file, just use some client like mobaxterm to ssh as your
 **Important caveat about remote GMing, images that are not currently displayed don't get saved as a remote gm, so always hop into xpra to save the file directly, then copy it off of the server via mobaxterm again.**
 
 If you ever close the maptool instance, you can right click the little tray icon xpra has, go to server, then run command. type in exactly `/opt/MapTool/MapTool` and wait, should re-open.
+
 Updates to the server can be done by just wgeting the deb and `apt install`ing it again.
 
 ### Other things to note!
