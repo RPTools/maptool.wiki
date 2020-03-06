@@ -33,7 +33,7 @@ make maptool user so not exceptionally insecure:
 sudo useradd maptool
 sudo passwd maptool
 ```
-use whatever password, but pick a different one from your xpra password.  It l be unlikely to be used after the inital setup.
+use whatever password, but pick a different one from your xpra password.  It is unlikely to be used after the initial setup.
 
 now, make sure the /home/maptool directory exists, if not, make it.
 ```
