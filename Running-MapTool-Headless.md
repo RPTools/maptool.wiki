@@ -18,6 +18,8 @@ sudo apt-get install xpra
 ```
 wget https://github.com/RPTools/maptool/releases/download/1.5.13/maptool-1.5.13.deb
 sudo apt install /home/<username>/maptool-1.5.13.deb
+# alternatively if apt fails to install this way
+sudo dpkg -i install maptool-1.5.13.deb
 ```
 if it complains about missing xdg-desktop-menu:
 `sudo nano /usr/bin/xdg-desktop-menu`
