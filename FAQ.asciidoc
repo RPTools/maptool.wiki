@@ -41,13 +41,17 @@ Note: Create a copy or change it back after launching MapTool, otherwise it will
 
 You can manually edit the startup settings. They are stored in the `jvmuserargs.cfg` file at the following locations, specifically under the `[JVMUserOverrideOptions]` header:
 
-// The striping isn't being turned off on this table...? :(
-[cols="2a;9a", stripes=hover]
-|====================
-| macOS   | `~/Library/Application Support/net.rptools.maptool.client/packager/jvmuserargs.cfg`
-| Windows | ``C:\Users\``__username__``\AppData\Roaming\net.rptools.maptool.client\packager\jvmuserargs.cfg``
-| Linux   | `~/.local/net.rptools.maptool.client/packager/jvmuserargs.cfg`
-|====================
+* macOS
++
+`~/Library/Application Support/net.rptools.maptool.client/packager/jvmuserargs.cfg`
+
+* Windows
++
+``C:\Users\``__username__``\AppData\Roaming\net.rptools.maptool.client\packager\jvmserargs.cfg``
+
+* Linux
++
+`~/.local/net.rptools.maptool.client/packager/jvmuserargs.cfg`
 
 ### On macOS, how do I run a second instance of MapTool on the same computer?
 
