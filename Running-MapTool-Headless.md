@@ -67,7 +67,7 @@ Lets assume your user is also missing a log folder!
 
 First off!
 
-`cat etc/passwd | grep maptool`
+`cat /etc/passwd | grep maptool`
 
 gives you something like: `maptool:x:1003:1003::/home/maptool:/bin/bash`
 
