@@ -64,9 +64,11 @@ Run the following commands in the IntelliJ terminal window
   - See https://devconnected.com/how-to-set-upstream-branch-on-git/ section on [“Why are upstream branches so useful”](https://devconnected.com/how-to-set-upstream-branch-on-git/)
 5. git remote -v
   - should now show
-```origin https://github.com/[youraccount]/maptool.git (fetch)
+```
+origin https://github.com/[youraccount]/maptool.git (fetch)
 origin https://github.com/[youraccount]/maptool.git (push)
 upstream https://github.com/RPTools/maptool.git (fetch)
-upstream https://github.com/RPTools/maptool.git (push)```
+upstream https://github.com/RPTools/maptool.git (push)
+```
 6. git push -u origin develop
   - This is how you push your changes back to your repository. You're now ready to do some development and/or testing!  Reward yourself!
