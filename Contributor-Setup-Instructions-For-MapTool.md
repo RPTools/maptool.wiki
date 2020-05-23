@@ -30,15 +30,15 @@ Note that the method for setting your Java environment variables is OS-dependent
 
 ### Notes:
 * Most things are done via Gradle for you. But if something isn't right, always check these three places and you can run from Gradle or IntelliJ if you want interchangeable in the first screenshot.
-* There's also a plugin to pick JDK versions and IntelliJ can download them but the team normally works via the command line via the Command Line Tool plugin.
+* There's also a plugin to pick JDK versions and IntelliJ can download them but the team normally works in the  Command Line Tool plugin.
 * To switch to a new JDK or use it for the CLI set the JAVA_HOME environment variable on your system (method varies by OS) and Update your path to JAVA_HOME/bin
 
-# Popular Plugins
+## Popular Plugins
 Below are a few plugins used by the RPTools developers. The instructions below use the Terminal supplied by the Command Line Tool.
 * IdeaVIM - VI editor that is (in)famous for its keystroke commands
 * Command Line Tool - brings up a shell window within IntelliJ
 
-# How to Clone MapTool
+## How to Clone MapTool
 To either develop new MapTool features, fix bugs, or simply test unreleased code, you’ll need to make a clone of MapTool. These instructions will be specific to GitHub and MapTool but a similar process should work for TokenTool or DiceTool.
 
 If you haven't already done so, create a GitHub account. Even if you don’t develop you should have one to log and track issues. 
@@ -64,9 +64,9 @@ Run the following commands in the IntelliJ terminal window
   - See https://devconnected.com/how-to-set-upstream-branch-on-git/ section on [“Why are upstream branches so useful”](https://devconnected.com/how-to-set-upstream-branch-on-git/)
 5. git remote -v
   - should now show
-    - origin	https://github.com/[youraccount]/maptool.git (fetch)
-    - origin	https://github.com/[youraccount]/maptool.git (push)
-    - upstream	https://github.com/RPTools/maptool.git (fetch)
-    - upstream	https://github.com/RPTools/maptool.git (push)
+```origin https://github.com/[youraccount]/maptool.git (fetch)
+origin https://github.com/[youraccount]/maptool.git (push)
+upstream https://github.com/RPTools/maptool.git (fetch)
+upstream https://github.com/RPTools/maptool.git (push)```
 6. git push -u origin develop
   - This is how you push your changes back to your repository. You're now ready to do some development and/or testing!  Reward yourself!
