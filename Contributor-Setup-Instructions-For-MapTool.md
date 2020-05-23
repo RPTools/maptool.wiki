@@ -89,4 +89,35 @@ git push -u origin develop
 ```
 
 You're now ready to do some development and/or testing!  Reward yourself!
+## Building MapTool in IntelliJ
+You’ll build MapTool via the gradlew command in the terminal window you used to get Git set up. Please note, Linux and Mac users will need to use ./gradlew instead. Windows users may need to use .\gradlew
 
+* Run Spotless against your local copy of MapTool source
+```
+gradlew spotlessapply
+```
+* To compile and run MapTool
+```
+gradlew run
+```
+* To create an installable package run
+```
+gradlew jpackage
+```
+## Contributing Code
+1. create a new branch off of develop, so be sure to start by checking out that branch. This is helpful in case you need to go back to a clean develop branch for testing -- just switch back to develop and delete the messed up one. :)
+```
+git checkout -b some-new-idea-or-issue-number 
+```
+1. Make your amazing changes
+1. Store your changes in your local repository
+```
+git commit
+```
+1. upload your changes to your GitHub account fork
+```
+git push
+```
+1. Open a PR back to the RPTools develop branch (unless there is a feature branch instead that you are working on)
+
+Happy Coding!
