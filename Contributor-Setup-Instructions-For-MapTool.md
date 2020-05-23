@@ -11,7 +11,7 @@ Steps on installing our preferred IDE, IntelliJ Idea from JetBrains (however, yo
 MapTool is moving to Java 14 from Java 10. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 14. 
 
 The instructions below assume you will download Java 14 into a directory. If your OS has an installation manager who can install Java 14 you can do that instead. 
-1. Download OpenJDK 1.4 from https://adoptopenjdk.net/
+1. Download OpenJDK 14 from https://adoptopenjdk.net/
 2. Pick JDK 14 and Hotspot for the JVM from the Open JDK install
 3. Install the JDK per the instructions
 
