@@ -48,21 +48,34 @@ You will first need to fork MapTool into your account for the instructions below
 These instructions also assume you've installed IntelliJ and have installed the Command Line Tool which allows access to the IntelliJ terminal.
 
 Run the following commands in the IntelliJ terminal window
-1. git checkout develop
-  - This will check out the develop branch from your repository and set it as your working branch
-2. git remote -v 
-  - This verifies that when you do a pull and push you are pointing to the correct location. The output should look something like
-    - origin  https://github.com/[youraccount]/maptool.git (fetch)
-    - origin  https://github.com/[youraccount]/maptool.git (push)
-3. git remote add upstream https://github.com/RPTools/maptool.git
-  - This adds the RPTools MapTool repository as the authoritative upstream source for code. 
-  - This allows you to pull changes from the RPTools repository directly to your workstation without going through the step of syncing our code to your GitHub repository first.
-4. git pull -r upstream develop
+1. This will check out the develop branch from your repository and set it as your working branch
+```
+git checkout develop
+```
+2. This verifies that when you do a pull and push you are pointing to the correct location. 
+```
+git remote -v 
+```
+  - The output should look something like
+```
+origin  https://github.com/[youraccount]/maptool.git (fetch)
+origin  https://github.com/[youraccount]/maptool.git (push)
+```
+3. This adds the RPTools MapTool repository as the authoritative upstream source for code which allows you to pull changes from the RPTools repository directly to your workstation without going through the step of syncing our code to your GitHub repository first.
+```
+git remote add upstream https://github.com/RPTools/maptool.git
+```
+4. This gets the latest code from RPTools.
+```
+git pull -r upstream develop
+```
   - The message should show your branch is up to date with your GitHub repository
-  - This gets the latest code from RPTools.
   - You cannot push to upstream; you must push to origin (your repo) and create a PR.
   - See https://devconnected.com/how-to-set-upstream-branch-on-git/ section on [“Why are upstream branches so useful”](https://devconnected.com/how-to-set-upstream-branch-on-git/)
-5. git remote -v
+5. Make sure the changes took effect
+```
+git remote -v
+```
   - should now show
 ```
 origin https://github.com/[youraccount]/maptool.git (fetch)
@@ -70,5 +83,10 @@ origin https://github.com/[youraccount]/maptool.git (push)
 upstream https://github.com/RPTools/maptool.git (fetch)
 upstream https://github.com/RPTools/maptool.git (push)
 ```
-6. git push -u origin develop
-  - This is how you push your changes back to your repository. You're now ready to do some development and/or testing!  Reward yourself!
+6. To push any changes from your local copy back to your repository, run
+``` 
+git push -u origin develop
+```
+
+You're now ready to do some development and/or testing!  Reward yourself!
+
