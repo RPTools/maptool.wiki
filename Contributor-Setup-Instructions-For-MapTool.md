@@ -45,7 +45,7 @@ If you haven't already done so, create a GitHub account. Even if you don’t dev
 
 Run the following commands in the IntelliJ terminal window
 1. git checkout develop
-   This will check out the develop branch from your repository and set it as your working branch
+  This will check out the develop branch from your repository and set it as your working branch
 2. git remote -v 
 3. git remote add upstream https://github.com/RPTools/maptool.git
 4. git pull -r upstream develop
