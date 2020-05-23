@@ -108,15 +108,15 @@ gradlew jpackage
 ```
 git checkout -b some-new-idea-or-issue-number 
 ```
-1. Make your amazing changes
+2. Make your amazing changes
 1. Store your changes in your local repository
 ```
 git commit
 ```
-1. upload your changes to your GitHub account fork
+4. upload your changes to your GitHub account fork
 ```
 git push
 ```
-1. Open a PR back to the RPTools develop branch (unless there is a feature branch instead that you are working on)
+5. Open a PR back to the RPTools develop branch (unless there is a feature branch instead that you are working on)
 
 Happy Coding!
