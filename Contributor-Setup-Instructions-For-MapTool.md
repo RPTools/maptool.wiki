@@ -41,12 +41,19 @@ Below are a few plugins used by the RPTools developers. The instructions below u
 # How to Clone MapTool
 To either develop new MapTool features, fix bugs, or simply test unreleased code, you’ll need to make a clone of MapTool. These instructions will be specific to GitHub and MapTool but a similar process should work for TokenTool or DiceTool.
 
-If you haven't already done so, create a GitHub account. Even if you don’t develop you should have one to log and track issues. You will first need to fork MapTool into your account for the instructions below to work. These instructions also assume you've installed IntelliJ and have installed the Command Line Tool which allows access to the IntelliJ terminal.
+If you haven't already done so, create a GitHub account. Even if you don’t develop you should have one to log and track issues. 
+
+You will first need to fork MapTool into your account for the instructions below to work. MapTool resides at https://github.com/RPTools/maptool
+
+These instructions also assume you've installed IntelliJ and have installed the Command Line Tool which allows access to the IntelliJ terminal.
 
 Run the following commands in the IntelliJ terminal window
 1. git checkout develop
   - This will check out the develop branch from your repository and set it as your working branch
 2. git remote -v 
+  - This verifies that when you do a pull and push you are pointing to the correct location. The output should look something like
+    - origin  https://github.com/[youraccount]/maptool.git (fetch)
+    - origin  https://github.com/[youraccount]/maptool.git (push)
 3. git remote add upstream https://github.com/RPTools/maptool.git
 4. git pull -r upstream develop
 5. git remote -v
