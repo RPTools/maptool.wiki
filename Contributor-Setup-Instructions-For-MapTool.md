@@ -52,6 +52,5 @@ b. Click the Fork button in the upper right corner of our page: https://github.c
 * git pull -r upstream develop
 * git remote -v
 * git push -u origin develop
-
-4. git remote -v
+* git remote -v
 
