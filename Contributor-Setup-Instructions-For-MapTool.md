@@ -55,7 +55,18 @@ Run the following commands in the IntelliJ terminal window
     - origin  https://github.com/[youraccount]/maptool.git (fetch)
     - origin  https://github.com/[youraccount]/maptool.git (push)
 3. git remote add upstream https://github.com/RPTools/maptool.git
+  - This adds the RPTools MapTool repository as the authoritative upstream source for code. 
+  - This allows you to pull changes from the RPTools repository directly to your workstation without going through the step of syncing our code to your GitHub repository first.
 4. git pull -r upstream develop
+  - The message should show your branch is up to date with your GitHub repository
+  - This gets the latest code from RPTools.
+  - You cannot push to upstream; you must push to origin (your repo) and create a PR.
+  - See https://devconnected.com/how-to-set-upstream-branch-on-git/ section on [“Why are upstream branches so useful”](https://devconnected.com/how-to-set-upstream-branch-on-git/)
 5. git remote -v
+  - should now show
+    - origin	https://github.com/[youraccount]/maptool.git (fetch)
+    - origin	https://github.com/[youraccount]/maptool.git (push)
+    - upstream	https://github.com/RPTools/maptool.git (fetch)
+    - upstream	https://github.com/RPTools/maptool.git (push)
 6. git push -u origin develop
-7. git remote -v
+  - This is how you push your changes back to your repository. You're now ready to do some development and/or testing!  Reward yourself!
