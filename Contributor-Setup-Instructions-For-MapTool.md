@@ -10,27 +10,27 @@ Steps on installing our preferred IDE, IntelliJ Idea from JetBrains (however, yo
 ## Java 14 Installation and Setup
 MapTool is moving to Java 14 from Java 10. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 14. 
 
-The instructions below assume you will download Java 14 into a directory. If your OS has an installation manager who can install Java 14 you can do that instead. 
+The instructions below assume you will download Java 14 into a directory. If your OS has an installation manager that can install Java 14, you can do that instead. 
 1. Download OpenJDK 14 from https://adoptopenjdk.net/
 2. Pick JDK 14 and Hotspot for the JVM from the Open JDK install
 3. Install the JDK per the instructions
 
-If this is going to be the Java used for all your applications you can modify your JAVA_HOME and update your PATH to include JAVA_HOME/bin at the system level. If not, you’ll need to create a script you can run to use Java 14 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's .rc script.
+If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 14 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
 
-Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your workstation. Simply search for ‘setting java_home and path’ and select the option that matches your OS.
+Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your workstation. Simply search for _setting java_home and path_ and select the option that matches your OS.
 
 ## IntelliJ Installation and Setup
-1. Download and Install IntelliJ from IDEA following the directions @ ttps://www.jetbrains.com/idea/download
-2. Fork MapTool to your own GitHub account (create one, if necessary)
-3. During IntelliJ installation, clone your MapTool (or TokenTool, or whatever) repository into a new project. On the screen where it asks for a new project, select the option that will allow you to create one from GitHub. There is a screen to log in, it will present you with a list of repositories. Select the appropriate one.
-4. Configure Gradle: from within the project, File -> Settings -> Build Tools -> Gradle and select your JDK
-5. Add SDK: File->Project Structure-> SDKs -> select 14
-6. Set Project Settings - from the same screen, go to Project settings->Project and set Product SDK, Project Language Level, and Project Compiler Output
+1. Fork MapTool to your own GitHub account (see [How To Clone MapTool](#How-to-Clone-MapTool), below)
+2. Download and install IntelliJ from IDEA following the directions at https://www.jetbrains.com/idea/download
+3. During IntelliJ installation, clone your personal MapTool from Step 1 (or TokenTool, or whatever) repository into a new project. On the screen where it asks for a new project, select the option that will allow you to create one from GitHub. There is a screen to log in, and it will present you with a list of repositories. Select the appropriate one.
+4. Configure Gradle: from within the project, File &rarr; Settings &rarr; Build Tools &rarr; Gradle and select your JDK
+5. Add SDK: from File &rarr; Project Structure &rarr; SDKs &rarr; select `14` (for Java 14)
+6. Set Project Settings: from the same screen, go to Project settings &rarr; Project and set Product SDK, Project Language Level, and Project Compiler Output
 
 ### Notes:
 * Most things are done via Gradle for you. But if something isn't right, always check these three places and you can run from Gradle or IntelliJ if you want interchangeable in the first screenshot.
 * There's also a plugin to pick JDK versions and IntelliJ can download them but the team normally works in the  Command Line Tool plugin.
-* To switch to a new JDK or use it for the CLI set the JAVA_HOME environment variable on your system (method varies by OS) and Update your path to JAVA_HOME/bin
+* To switch to a new JDK, or to use it for the CLI, set the `JAVA_HOME` environment variable on your system (method varies by OS) and update your path to the new `JAVA_HOME/bin`.  (Note that some Unix GUI environments are not executed in a way that causes your shell's **rc** file to be invoked first.  If your tooling doesn't seem to be picking up the correct version of Java, this may be the issue.)
 
 ## Popular Plugins
 Below are a few plugins used by the RPTools developers. The instructions below use the Terminal supplied by the Command Line Tool.
@@ -40,7 +40,7 @@ Below are a few plugins used by the RPTools developers. The instructions below u
 ## How to Clone MapTool
 To either develop new MapTool features, fix bugs, or simply test unreleased code, you’ll need to make a clone of MapTool. These instructions will be specific to GitHub and MapTool but a similar process should work for TokenTool or DiceTool.
 
-If you haven't already done so, create a GitHub account. Even if you don’t develop you should have one to log and track issues. 
+If you haven't already done so, create a GitHub account. Even if you are not a developer, you should have one to log and track issues.
 
 You will first need to fork MapTool into your account for the instructions below to work. MapTool resides at https://github.com/RPTools/maptool
 
