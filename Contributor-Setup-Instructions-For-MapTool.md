@@ -15,13 +15,14 @@ This document contains instructions for:
 MapTool is moving to Java 14 from Java 10. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 14. 
 
 The instructions below assume you will download Java 14 into a directory. If your OS has an installation manager that can install Java 14, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
-1. Download OpenJDK 14 from https://adoptopenjdk.net/
-2. Pick JDK 14 and Hotspot for the JVM from the Open JDK install
-3. Install the JDK per the instructions
+
+1. Download OpenJDK 14 from <https://adoptopenjdk.net/>.
+2. Pick JDK 14 and Hotspot for the JVM from the Open JDK install.
+3. Install the JDK per the instructions.
 
 If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 14 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
 
-Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your OS and version. Search for *setting java_home and path* and select the option that matches your OS.
+Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your OS and version. Search for **setting java_home and path** and select the option that matches your OS.
 
 ## How to Clone MapTool
 
@@ -29,23 +30,23 @@ To either develop new MapTool features, fix bugs, or simply test unreleased code
 
 If you haven't already done so, create a GitHub account. Even if you are not a developer, you should have one to log and track issues.
 
-You will first need to fork MapTool into your GitHub account for the instructions below to work. MapTool resides at https://github.com/RPTools/maptool
+You will first need to fork MapTool into your GitHub account for the instructions below to work. MapTool resides at <https://github.com/RPTools/maptool>.
 
-These instructions also assume you've installed IntelliJ and the Command Line Tool plugin which allows access to the IntelliJ terminal.
+These instructions also assume you've installed IntelliJ and the Command Line Tool plugin which allows access to the IntelliJ terminal, but these commands can be executed at the command prompt as well.
 
 <a id="Settings"/>References to **Settings** within this document mean the project settings within the IntelliJ IDEA.  On Windows and Linux, this means selecting **File &rarr; Settings...**, and on macOS it means selecting **IntelliJ IDEA &rarr; Preferences...**.  (Note that IntelliJ may move the menu options described in this document, so please refer to their current documentation for specifics if you detect a mismatch.)
 
-Run the following commands in the IntelliJ terminal window:
+Run the following commands in the IntelliJ terminal window (or an OS command prompt while in the project directory):
 
-1. This will check out the `develop` branch from your repository and set it as your working branch.  You can also do this via IntelliJ:  right-click on **maptool** in the Project Explorer and select **Git &rarr; Repository &rarr; Branches...** and select the branch from the **Local** or **Remote** area (you would chose **Local** in this case).
+1. This will check out the `develop` branch from your repository and set it as your working branch.  You can also do this via IntelliJ:  right-click on **maptool** in the Project Explorer and select **Git &rarr; Repository &rarr; Branches...** and select the branch from the **Local** section.
 
     `git checkout develop`
 
-2. This verifies that when you do a pull and push you are pointing to the correct location. 
+2. This verifies that when you do a `pull` and `push` you are pointing to the correct location. 
 
     `git remote -v`
 
-    The output should look something like:
+    The output should look something like (replace `YourGitHubName` with your account name):
 
     ```
     origin   https://github.com/YourGitHubName/maptool.git (fetch)
@@ -60,7 +61,7 @@ Run the following commands in the IntelliJ terminal window:
 
     `git remote -v`
 
-    Should show:
+    Should show something like this (replace `YourGitHubName` with your account name):
 
     ```
     origin   https://github.com/YourGitHubName/maptool.git (fetch)
@@ -83,9 +84,9 @@ Run the following commands in the IntelliJ terminal window:
 
 ## IntelliJ Installation and Setup
 
-1. Fork MapTool to your own GitHub account (see [How To Clone MapTool](#how-to-clone-maptool), above)
+1. Fork MapTool to your own GitHub account (see [How To Clone MapTool](#how-to-clone-maptool), above).
 
-2. Download and install **IntelliJ** following the directions at https://www.jetbrains.com/idea/download
+2. Download and install **IntelliJ** following the directions at <https://www.jetbrains.com/idea/download>.
 
 3. During IntelliJ installation, you will receive the following prompts (and perhaps others, if new options have been added since this was written):
 
@@ -128,9 +129,9 @@ Run the following commands in the IntelliJ terminal window:
 
 Below are a few plugins used by the RPTools developers. The instructions below use the Terminal supplied by the Command Line Tool.
 
-* IdeaVIM - VI editor that is (in)famous for its keystroke commands
+* IdeaVIM - VI editor that is (in)famous for its keystroke commands.
 
-* Command Line Tool - brings up a shell window within IntelliJ
+* Command Line Tool - brings up a shell window within IntelliJ.
 
 You're now ready to do some development and/or testing!  Reward yourself!
 
