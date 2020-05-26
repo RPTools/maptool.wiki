@@ -1,3 +1,5 @@
+Currently updating...
+
 MapTool has evolved over the years to make it easier for community members to contribute source code to MapTool. RPTools uses Git for source code control, Gradle for builds, Spotless for source code formatting, and GitHub as our source code repository and CI/CD platform integration with a number of 3rd party plugins.
 
 This document contains:
