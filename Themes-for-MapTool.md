@@ -5,15 +5,17 @@ Note that the theme file must be renamed to _**Default.theme**_ to be automatica
 ## Theme Locations
 **User Home under Windows:**
 
-`c:\users\username\`
+`%USERPROFILE%`
+
+_(The placeholder %USERPROFILE% points to your user home directory, e.g. C:\Users\YOURUSERNAME\. You can type this in the explorer or any file dialog.)_
 
 **MapTool config directory under Windows:**
 
-`c:\users\username\.maptool-rptools\config`
+`%USERPROFILE%\.maptool-rptools\config`
 
 **Working directory for default installation under Windows**
 
-`c:\users\username\appdata\local\MapTool\app`
+`%USERPROFILE%\appdata\local\MapTool\app`
 
 ## Theme Packs
 
