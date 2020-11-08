@@ -3,6 +3,8 @@ MapTool uses the TinyLaF look-and-feel library for the look and feel of MapTool.
 Note that the theme file must be renamed to _**Default.theme**_ to be automatically loaded. Case doesn't matter on Windows but may on Linux and MacOS.
 
 ## Theme Locations
+Theme locations apply to MT versions 1.5.  For 1.6 and later use `C:\Users\[user]\.maptool-rptools\themes\ui`
+
 **User Home under Windows:**
 
 `%USERPROFILE%`
