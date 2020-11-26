@@ -2,6 +2,8 @@
 
 _Prereq: Having an AWS instance up and reachable using Ubuntu linux and also have opened the ports needed for this._
 
+This guide references MT 1.5.13.  Using it with later versions will require adjusting paths/filenames to match the version you are using.
+
 ### install xpra
 
 ```
