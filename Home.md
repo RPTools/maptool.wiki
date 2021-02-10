@@ -1,7 +1,7 @@
-Welcome to the MapTool wiki!
+Welcome to the MapTool Development wiki!
 
 ## User Documentation
-Most user focused documentation will be found on the main [RPTools Documentation Wiki](http://www.lmwcs.com/rptools/wiki/Main_Page).  Some Frequently Asked Questions are answered on the FAQ page here in the GitHub wiki.
+Most user focused documentation will be found on the main [RPTools Documentation Wiki](https://wiki.rptools.info/index.php/Main_Page).  Some Frequently Asked Questions are answered on the FAQ page here in the GitHub wiki.
 
 [FAQ](FAQ)
 
