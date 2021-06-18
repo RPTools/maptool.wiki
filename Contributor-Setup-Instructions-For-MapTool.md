@@ -3,7 +3,7 @@
 MapTool has evolved over the years to make it easier for community members to contribute source code.  RPTools uses **Git** for source code control, **Gradle** for builds, **Spotless** for source code formatting, and **GitHub** as our source code repository and CI/CD platform integration with a number of 3rd party plugins.
 
 This document contains instructions for:
-* How to install a Java 14 JDK (Java Development Kit)
+* How to install a Java 16 JDK (Java Development Kit)
 * How to download the MapTool source code to your local workstation
 * Installing the team's preferred IDE, **IntelliJ IDEA** from JetBrains (however, you can use any IDE you prefer)
 * How to build MapTool on your workstation
@@ -14,10 +14,10 @@ This document contains instructions for:
 
 As of MapTool 1.9.0 we are using Java 16. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 16. 
 
-The instructions below assume you will download Java 14 into a directory. If your OS has an installation manager that can install Java 14, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
+The instructions below assume you will download Java 16 into a directory. If your OS has an installation manager that can install Java 16, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
 
 1. Download OpenJDK 16 from <https://adoptopenjdk.net/>.
-2. Pick JDK 14 and Hotspot for the JVM from the Open JDK install.
+2. Pick JDK 16 and Hotspot for the JVM from the Open JDK install.
 3. Install the JDK per the instructions.
 
 If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 14 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
@@ -115,7 +115,7 @@ Run the following commands in the IntelliJ terminal window (or an OS command pro
 
         * Select **Project** in the sidebar and set **Product SDK** and **Project Language Level**.  The **Project compiler output** default value does not need to be changed.  If you only have one JDK installed, these fields should be filled in.
 
-        * Select **SDKs** in the sidebar and select your SDK version, `14` (for Java 14).  If you only have one JDK installed, it should be filled in.
+        * Select **SDKs** in the sidebar and select your SDK version, `16` (for Java 16).  If you only have one JDK installed, it should be filled in.
 
 ### Notes:
 
@@ -151,9 +151,14 @@ You’ll build MapTool via the `gradlew` command in the Terminal window (which y
 
     `gradlew jpackage`
 
-    You'll find the output in the `releases` subdirectory.  Various inputs for the build process are under the `package` subdirectory.
+    You'll find the output in the `releases` sub-directory.  Various inputs for the build process are under the `package` sub-directory.
 
 ## Contributing Code
+
+Before anything else, you should let the RPTools team know you want to work on a new feature or bug-fix.  Check GitHub to see if an issue is already open for what you want to do or something similar.
+
+* If there is an issue open, make a comment on it saying you would like to work on it so it can be assigned to you.  You'll reference that issue when you make a pull request later.
+* If you can't find an issue, create one and use the appropriate Bug or Feature template.  Be sure to state that you want to work on implementing the fix or feature.
 
 1. Create a new branch from `develop` (or the feature branch you're working from).  Be sure to start by checking out that branch.
 
