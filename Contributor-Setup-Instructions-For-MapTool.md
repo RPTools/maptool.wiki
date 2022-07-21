@@ -3,24 +3,24 @@
 MapTool has evolved over the years to make it easier for community members to contribute source code.  RPTools uses **Git** for source code control, **Gradle** for builds, **Spotless** for source code formatting, and **GitHub** as our source code repository and CI/CD platform integration with a number of 3rd party plugins.
 
 This document contains instructions for:
-* How to install a Java 16 JDK (Java Development Kit)
+* How to install a Java 17 JDK (Java Development Kit)
 * How to download the MapTool source code to your local workstation
 * Installing the team's preferred IDE, **IntelliJ IDEA** from JetBrains (however, you can use any IDE you prefer)
 * How to build MapTool on your workstation
 * How to create a feature branch
 * How to submit your feature back to RPTools for review and inclusion in future builds
 
-## Java 16 Installation and Setup
+## Java 17 Installation and Setup
 
-As of MapTool 1.9.0 we are using Java 16. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 16. 
+As of December 15th, 2021 we are using Java 17. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 17. 
 
-The instructions below assume you will download Java 16 into a directory. If your OS has an installation manager that can install Java 16, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
+The instructions below assume you will download Java 17 into a directory. If your OS has an installation manager that can install Java 17, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
 
-1. Download OpenJDK 16 from <https://adoptopenjdk.net/>.
-2. Pick JDK 16 and Hotspot for the JVM from the Open JDK install.
+1. Download OpenJDK 17 from <https://adoptopenjdk.net/>.
+2. Pick JDK 17 and Hotspot for the JVM from the Open JDK install.
 3. Install the JDK per the instructions.
 
-If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 16 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
+If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 17 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
 
 Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your OS and version. Search for **setting java_home and path** and select the option that matches your OS.
 
@@ -115,7 +115,7 @@ Run the following commands in the IntelliJ terminal window (or an OS command pro
 
         * Select **Project** in the sidebar and set **Product SDK** and **Project Language Level**.  The **Project compiler output** default value does not need to be changed.  If you only have one JDK installed, these fields should be filled in.
 
-        * Select **SDKs** in the sidebar and select your SDK version, `16` (for Java 16).  If you only have one JDK installed, it should be filled in.
+        * Select **SDKs** in the sidebar and select your SDK version, `17` (for Java 17).  If you only have one JDK installed, it should be filled in.
 
 ### Notes:
 
