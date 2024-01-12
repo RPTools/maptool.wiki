@@ -14,7 +14,8 @@ Some Frequently Asked Questions are answered on the FAQ page here in the GitHub 
 There is no stand-alone design document at this point. Most concepts you need to follow are documented in the relevant code sections.
 Here are some general pointers;
 1. [Localisation and Language Use](Localisation-and-Language-Use)
-2. Plan for future improvements. 
+2. [Form Design](Form-Design)
+3. Plan for future improvements. 
   * Try to keep you code adaptable and usable with future changes.
   * Build your code with the ability to be incorporated elsewhere.
 
