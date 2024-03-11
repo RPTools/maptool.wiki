@@ -29,5 +29,5 @@
 
 ## 1️⃣ Latest Final (stable) Release
 
-* Latest version (currently redirects to 1.14.3; same as the RPTools.net download page)
+* Latest version (same as the RPTools.net download page)
 * https://github.com/RPTools/maptool/releases/latest 
