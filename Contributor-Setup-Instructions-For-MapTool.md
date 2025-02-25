@@ -3,26 +3,36 @@
 MapTool has evolved over the years to make it easier for community members to contribute source code.  RPTools uses **Git** for source code control, **Gradle** for builds, **Spotless** for source code formatting, and **GitHub** as our source code repository and CI/CD platform integration with a number of 3rd party plugins.
 
 This document contains instructions for:
-* How to install a Java 17 JDK (Java Development Kit)
+* How to install a Java JDK (Java Development Kit)
 * How to download the MapTool source code to your local workstation
 * Installing the team's preferred IDE, **IntelliJ IDEA** from JetBrains (however, you can use any IDE you prefer)
 * How to build MapTool on your workstation
 * How to create a feature branch
 * How to submit your feature back to RPTools for review and inclusion in future builds
 
-## Java 17 Installation and Setup
+## Java Installation and Setup
+First check which version of Java the development version of MapTool is being built with. You can do this by checking the [shared.gradle](https://github.com/RPTools/maptool/blob/55b1bd843fbefdf8907f0bdb4c5d5a65b678842b/buildSrc/shared.gradle) file.
 
-As of December 15th, 2021 we are using Java 17. We package a JVM with our tools so normal tool users don’t need to work about a JDK install. However, if you’re coding or testing unreleased code you’ll need to make sure your development environment points to Open JDK 17. 
+You can determine the Java version by searching for the `java` block in this file, it will look something like this
+```gradle
+java {
+    sourceCompatibility = JavaVersion.VERSION_XX
+    targetCompatibility = JavaVersion.VERSION_XX
+}
+```
+Usually both the source and target will be the same version, if they are not pick which ever is higher.
 
-The instructions below assume you will download Java 17 into a directory. If your OS has an installation manager that can install Java 17, you can use that instead.   (For example, Linux users may want to use **apt** or **yum** or whatever tool their distribution provides, and macOS users may want to use **brew** or **fink**.)
+MapTool is distributed with the Temurin JDK. The easiest way to install multipe JDK versions and manage them is to use [SDKMAN](https://sdkman.io/install/#/), once installing SDKMAN you can install the correct version with 
+```
+sdkman install java-<version>-tem
+```
 
-1. Download OpenJDK 17 from <https://adoptopenjdk.net/>.
-2. Pick JDK 17 and Hotspot for the JVM from the Open JDK install.
-3. Install the JDK per the instructions.
+SDKMAN can be installed on Linux and Mac OS. To install SDKMAN on windows you will need to either install Git Bash (which is installed with [git](https://git-scm.com/downloads/win#/)
 
-If this is going to be the Java used for all your applications you can modify your `JAVA_HOME` and update your `PATH` to include `JAVA_HOME/bin` at the system level. If not, you’ll need to create a script you can run to use Java 17 via a command-line interface. Modifying these will require a reboot on Windows. Mac and Linux users should simply need to source their shell's **rc** script (for example, `.bashrc` for Bash and `.zshrc` for Zsh).  (Linux users may want to take advantage of the **alternatives** support provided by Linux.  Configuring **alternatives** will not be discussed here.)
 
-Note that the method for setting your Java environment variables is OS-dependent but a quick search should yield the steps for your OS and version. Search for **setting java_home and path** and select the option that matches your OS.
+If you do not wish to install SDKMAN then you can install the JDK from the following link [Temurin JDK](https://adoptium.net/temurin/releases/#/).
+(Using SDKMAN is so much easier to manage your JVM's so it is the suggested way)
+
 
 ## How to Clone MapTool
 
@@ -153,6 +163,12 @@ You’ll build MapTool via the `gradlew` command in the Terminal window (which y
 
     You'll find the output in the `releases` sub-directory.  Various inputs for the build process are under the `package` sub-directory.
 
+You can also add these to the run / debug configurations you can edit these configurations by selecting the `Edit Configurations` menu option under the Gradle Menu (the elephant icon). The values for the configuration should be
+   * Name: {What ever name you want to call it}
+   * Run on: `Local Machine`
+   * Run: {The gradle command you want to run e.g. `run` or `spotlessApply`, you can have more than one like `spotlessCheck run` to peform formatting check before executing)
+   * Gradle Project: `maptool`
+
 ## Contributing Code
 
 Before anything else, you should let the RPTools team know you want to work on a new feature or bug-fix.  Check GitHub to see if an issue is already open for what you want to do or something similar.
@@ -197,5 +213,10 @@ Before anything else, you should let the RPTools team know you want to work on a
     2. Pull changes from `upstream develop` (see [previous description](#PullLatest)).
     3. Merge any updated code from `develop` into your branch.  (If you have multiple active branches, you will need to do this step and the next for each one.)
     4. Push the changes in your branch to your repository on GitHub.  This should cause the PR to automatically refresh and trigger our CI/CD process.  You can visit your PR to make sure this happened.
+
+
+For more information using git you can read or download the [Pro Git Book](https://git-scm.com/book/en/v2#/) for free, or [Using Git in IntelliJ](https://www.jetbrains.com/help/idea/using-git-integration.html#/).
+
+
 
 Happy Coding!
