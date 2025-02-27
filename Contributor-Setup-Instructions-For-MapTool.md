@@ -11,7 +11,7 @@ This document contains instructions for:
 * How to submit your feature back to RPTools for review and inclusion in future builds
 
 ## Java Installation and Setup
-First check which version of Java the development version of MapTool is being built with. You can do this by checking the [shared.gradle](https://github.com/RPTools/maptool/blob/55b1bd843fbefdf8907f0bdb4c5d5a65b678842b/buildSrc/shared.gradle) file.
+First check which version of Java the development version of MapTool is being built with. You can do this by checking the [buildSrc/shared.gradle](https://github.com/RPTools/maptool/blob/develop/buildSrc/java-version.gradle) file.
 
 You can determine the Java version by searching for the `java` block in this file, it will look something like this
 ```gradle
