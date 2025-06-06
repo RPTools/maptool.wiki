@@ -1,6 +1,6 @@
 # Localisation
   * All user-facing strings must be localised or offer a translatable description.
-  * Try to re-use existing translation keys or create translation keys that can be re-used.
+  * **Try to re-use existing translation keys or create translation keys that can be re-used**.
   * Create a context comment with each key-value pair. This allows translators to understand how the translated text is being used, e.g.
 ```
 # The type of line used to draw the grid, i.e. solid, dotted, dashed, etc.
