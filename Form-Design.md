@@ -1,4 +1,9 @@
-## SCROLL PANES
+## MigLayout
+Powerful tool for building layouts in code.
+Frustrating to find decent documentation.
+Refer to the [cheat sheet](https://www.miglayout.com/cheatsheet.html) and the [QuickStart Guide](http://www.miglayout.com/QuickStart.pdf)
+
+## Scroll Panes
 Use them but design for them not being required.
 Test your form design using a Large Print theme. 
 * Does it still fit on screen?
